@@ -71,8 +71,17 @@
     
 ## GLOBALS.ts:
     - timeoutIdArray
-    - postAFKcallbackArray
+    - postAFKcallbackArray    
     - postunAFKcallbackArray
     - 
-        
+## CallBacks/Hooks
+    - runs all the callbacks/methods/hooks/functions in the array
+    - clears the methods from the array after running them.
+    - can be abstracted into RunHooks class
+        - RunPostAFKCallbacks(RunHooks)
+        - RunPostunAFKCallbacks(RunHooks)
+insides:
+    - callBackArray
+    - addHook()
+    - processHooks() / runCallbacks()   
 
