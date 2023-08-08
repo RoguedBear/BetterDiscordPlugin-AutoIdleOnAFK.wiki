@@ -85,3 +85,7 @@ insides:
     - addHook()
     - processHooks() / runCallbacks()   
 
+# Typescript to try:
+- getting zlib from window rather than argument
+- putting the boilerplate in index
+- having my own class instead
