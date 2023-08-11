@@ -58,8 +58,9 @@
 ---
 
 ## Triggers:
-    - register [on start action (register event listener, sub event)]
-    - cleanup  [on stop action (remove event listener, unsub from event)]
+    - register     [on start action (register event listener, sub event)]
+    - cleanup      [on stop action (remove event listener, unsub from event)]
+    - getSettings  [returns a jsx component that changes that trigger's stage]
     
     - class: AFKTrigger 
     - class: UnAFKTrigger
